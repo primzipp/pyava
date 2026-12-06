@@ -1,15 +1,27 @@
-# pyava
-This is a Python API to control Avantes USB Spectroscope
+# pyava - Python 3
 
-You need python libraries : 
+This is a Python API to control Avantes USB spectroscopes.
 
-numpy 
+## Requirements
 
-pyusb for bulk communication 
+- Python 3.8 or newer
+- NumPy
+- PyUSB
+- Matplotlib
+- SciPy
 
-matplotlib for ploting spectrum
+Install dependencies:
 
-scipy fore line shape lorentzian fiting
+```bash
+python3 -m pip install numpy pyusb matplotlib scipy
+```
 
+## Usage
 
+Run the module with an Avantes USB device attached:
 
+```python
+from avaspec import AS5216
+
+spectrometer = AS5216()
+``>
